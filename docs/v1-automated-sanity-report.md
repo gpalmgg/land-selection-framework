@@ -10,8 +10,8 @@ All 12 layers passed automated checks.
 
 Regions parsed from `regions.js`: **20**
 Continents: europe, north-america
-GeoPackages dir: `/Users/gustafpalm/Projects/land-selection-framework/prototype/data/v1-exports`
-GeoJSON dir: `/Users/gustafpalm/Projects/land-selection-framework/prototype/data/processed`
+GeoPackages dir: `~/Projects/land-selection-framework/prototype/data/v1-exports`
+GeoJSON dir: `~/Projects/land-selection-framework/prototype/data/processed`
 
 ## Per-layer results
 ### water_stress (areal)

@@ -62,3 +62,7 @@ tmp/
 *.swp
 *.swo
 prototype/data/raw/
+
+# local agent state (not for publishing)
+.ntm/
+CLAUDE.md

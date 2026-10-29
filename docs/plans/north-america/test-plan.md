@@ -4,7 +4,7 @@
 
 ## Smoke test (run first, < 60s)
 ```bash
-python3 -m http.server 8765 --directory /Users/gustafpalm/Projects/land-selection-framework/prototype &
+python3 -m http.server 8765 --directory ~/Projects/land-selection-framework/prototype &
 sleep 1
 curl -s -o /dev/null -w "%{http_code}\n" http://localhost:8765/        # expect 200
 ```

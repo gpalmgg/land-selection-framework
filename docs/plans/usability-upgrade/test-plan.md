@@ -4,7 +4,7 @@ Deliverable type: **web app + behavior** (vanilla JS static site). Verification 
 
 ## Smoke test (< 60s)
 ```bash
-python3 -m http.server 8770 --bind 127.0.0.1 --directory /Users/gustafpalm/Projects/land-selection-framework/prototype
+python3 -m http.server 8770 --bind 127.0.0.1 --directory ~/Projects/land-selection-framework/prototype
 # Playwright: navigate http://127.0.0.1:8770/ ; expect 0 console errors; screenshot;
 # assert preset chip row visible (getComputedStyle.display !== 'none'); click a chip; #match-count changes.
 ```
@@ -15,7 +15,7 @@ Alive = page loads, chips render, a chip click re-filters. If this fails, stop.
 ## Group 1 — UI features (shared setup: local server)
 **Setup:**
 ```bash
-python3 -m http.server 8770 --bind 127.0.0.1 --directory /Users/gustafpalm/Projects/land-selection-framework/prototype
+python3 -m http.server 8770 --bind 127.0.0.1 --directory ~/Projects/land-selection-framework/prototype
 # open http://127.0.0.1:8770/
 ```
 **Teardown:** kill the http.server process.

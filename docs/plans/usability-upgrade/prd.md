@@ -2,7 +2,7 @@
 
 Source of truth for `/build` and `/qc`. Framework rule overrides everything: **no scoring, weighting, or ranking — filtering only.** Native units + source+vintage preserved. Em-dash-free. Zero fabricated content shipped.
 
-**Shared setup for all UI ACs:** `python3 -m http.server 8770 --bind 127.0.0.1 --directory /Users/gustafpalm/Projects/land-selection-framework/prototype` then open `http://127.0.0.1:8770/` (new port dodges stale ES-module cache). Where an AC says "Setup: shared server", this is it.
+**Shared setup for all UI ACs:** `python3 -m http.server 8770 --bind 127.0.0.1 --directory ~/Projects/land-selection-framework/prototype` then open `http://127.0.0.1:8770/` (new port dodges stale ES-module cache). Where an AC says "Setup: shared server", this is it.
 
 ---
 
@@ -57,7 +57,7 @@ Source of truth for `/build` and `/qc`. Framework rule overrides everything: **n
 ### AC-9 — Framework discipline preserved (no scoring)
 - **Description:** No composite scoring, weighting, or ranking is introduced anywhere by these features.
 - **Setup:** Setup: none (static analysis).
-- **Verify:** `grep -nEi 'score|weight|rank|sort.*by.*value|best.?fit|top.?pick' /Users/gustafpalm/Projects/land-selection-framework/prototype/src/main.js` returns no NEW scoring/ranking logic (pre-existing `rampColor`/unrelated matches noted and excused). `regionPasses` remains a pure boolean. Compare + shortlist render in neutral order.
+- **Verify:** `grep -nEi 'score|weight|rank|sort.*by.*value|best.?fit|top.?pick' ~/Projects/land-selection-framework/prototype/src/main.js` returns no NEW scoring/ranking logic (pre-existing `rampColor`/unrelated matches noted and excused). `regionPasses` remains a pure boolean. Compare + shortlist render in neutral order.
 - **Depth:** Manual read of preset, shortlist, compare, and next-step code confirms: presets only set thresholds; shortlist is a membership Set; compare iterates the starred set in selection/alpha order; next-step counts passing regions. Any sort present is alphabetical or selection-order, never by criterion value or pass-count.
 
 ### AC-10 — EU + NA intact, mobile clean, no regressions

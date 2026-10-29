@@ -53,7 +53,7 @@ Cache-bust: bump `?v=na2` → `?v=usab1` everywhere as the final engineering ste
   - Satisfies: AC-9, AC-10, AC-11 (live check)
   - Depends on: T-1..T-7
 
-- [ ] **T-9 [subagent] Deploy Phase 1 to prod + verify live.** `vercel deploy --prod --yes --cwd /Users/gustafpalm/Projects/land-selection-framework/prototype`. Then curl + Playwright the live URL: confirm bumped `?v=usab1` served, all four features work live, EU+NA intact, no console errors. Confirm `.vercelignore` excluded `region-depth.staging.js`.
+- [ ] **T-9 [subagent] Deploy Phase 1 to prod + verify live.** `vercel deploy --prod --yes --cwd ~/Projects/land-selection-framework/prototype`. Then curl + Playwright the live URL: confirm bumped `?v=usab1` served, all four features work live, EU+NA intact, no console errors. Confirm `.vercelignore` excluded `region-depth.staging.js`.
   - Files: (none — deploy)
   - Satisfies: ship gate
   - Depends on: T-8 PASS

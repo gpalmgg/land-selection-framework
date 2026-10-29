@@ -16,9 +16,9 @@ This file is therefore a **hybrid**: infra-fingerprint recon on the domains that
 **Binary detection matrix:**
 - whois: present (/usr/bin/whois)
 - dig: present (/usr/bin/dig)
-- subfinder: present (/Users/gustafpalm/go/bin/subfinder)
+- subfinder: present (~/go/bin/subfinder)
 - nmap: present (/opt/homebrew/bin/nmap) — not invoked; no process step calls for active port scanning in this passive-recon pass
-- httpx: present (/Users/gustafpalm/Library/Python/3.9/bin/httpx) — not invoked; no process step required it
+- httpx: present (~/Library/Python/3.9/bin/httpx) — not invoked; no process step required it
 - curl: present (/usr/bin/curl)
 
 **Service availability:**
