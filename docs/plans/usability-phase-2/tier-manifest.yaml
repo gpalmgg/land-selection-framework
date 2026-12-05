@@ -1,0 +1,43 @@
+# tier-manifest.yaml: canonical tier context for the pipeline
+# Written by /intake (chain front door), 2026-12-05.
+
+version: 1
+tier: standard
+set_by: intake
+set_date: 2026-12-05
+deliverable_type: mixed
+
+factors:
+  timing: normal
+  code_state: brownfield
+  task_count: 4-20
+  independence: sequential
+  fidelity: critical
+  cost: balanced
+  deliverable_type: mixed
+
+proof_gates:
+  non_doc_files: ">= 1"
+  code_to_doc_ratio: ">= 0.3"
+  test_files: "0-5"
+  forge_sessions: "0-1"
+  avg_session_time: "any"
+  total_non_doc_lines: "200-2000"
+
+governance:
+  required_artifacts:
+    - plan.md
+    - chain session prompts (u<N>-session-prompt.md)
+    - prove.md
+    - FEEDBACK-LEDGER.md
+  proof_standard: "exists+influenced"
+
+expectations:
+  systems: ">= 1"
+  sessions: "3-5 builds + review"
+  forge_mode: "skipped (chain instead)"
+
+override:
+  overridden: false
+  original_tier: null
+  reason: null
