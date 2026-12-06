@@ -1,0 +1,16 @@
+# Gustaf's dossier-check verdicts (intake, 2026-12-05/06)
+
+These are his rulings, given in the chain front-door chat against `CHECK-SHEET.md` (buckets) and `G1.md`–`G5.md` (rows). They are fixed inputs: chain sessions apply them and never re-decide them. When a row seems to need a different call, the session leaves the live text as it is and writes the row to `for-gustaf.md` as class D.
+
+| Bucket | His ruling (option chosen) | What the chain does |
+|---|---|---|
+| M: plain fixes (~50 rows) | "Apply all as proposed" | Apply each checker's PROPOSED wording; re-check each changed sentence against the cited dossier line. |
+| S: unsupported, possibly true (~15 rows) | "Source it or cut it" | Open a primary page (statute text, NOAA, the body's own page). If the page states the claim, cite it in the entry (`source`/`sourceUrl`, or the region's caseLinks pattern) and keep the claim. If not, delete the clause. Nothing unsourced stays. A page that returns 403/404 or needs a bot check counts as not opened. |
+| D: dossier is the stale side (4 rows) | "Dated note in dossier" | Keep the live text only where an opened source confirms it, and add a dated, sourced correction note to the dossier file without rewriting its original lines. Where no source opens (e.g. Estonia's Riigi Teataja), soften the live text to what is confirmed. |
+| L: same claim in land-standing.js | "Fix both files together" | Apply the same evidence rule to the listed facts in `land-standing.js` (Kootenays ALR dwellings, Virginia "four years", Bas-Saint-Laurent 1,095 days, NE Missouri cession dates). Never touch its territory or obligation wording otherwise. |
+| V: house-voice stances (~30 rows) | "Keep as written" | No change. |
+| C: host-community characterisations (~22 rows) | "Dossier's own wording" | Keep the point; replace anything that goes past the dossier with the dossier's phrasing (e.g. Cevennes "somewhat tribal" → "mature and networked, with competing schools of practice"; Saxony-Anhalt → "early, sustained local-economic relationships"); cut characterisations with no source (e.g. Millevaches "held together from the 1970s…"). |
+| N1: Oaxaca safety block | "Keep, with the 2 fixes" | Delete "infrastructure"; narrow the geography to "the Isthmus and the Pacific coast". Keep ACLED attributed. |
+| N2–N5: named nations and history | "One rule" | Match nation names to the shipped `land-standing.js` text and its opened sources; "unceded" stays (his option c). Attribute the Cayuga line to "the Cayuga Nation Council's website". Verify NE Missouri cession dates against Kappler (opened) or cut them. Huron-Wendat stays only if an opened source names them for Bas-Saint-Laurent. Name the three Sámi-homeland municipalities (Suomussalmi, Hyrynsalmi, part of Puolanka). Source Strathnaver or cut it. Keep the newcomer stances ("buying rural parcels here can be extractive", "should not ask for a seat"). Cut "at market prices". Downeast: give both names (Sipayik / Pleasant Point, Motahkomikuk / Indian Township). |
+
+Out of this ruling's reach (unchanged this run): the October held proposals for Vermont territory/obligation/contested and the Kootenays `contested` field in `reciprocity.js` / `land-standing.js`.
